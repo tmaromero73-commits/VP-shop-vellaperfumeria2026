@@ -1,0 +1,162 @@
+
+import type { Product } from './types';
+
+export const allProducts: Product[] = [
+    // --- MAQUILLAJE THE ONE & ONCOLOUR (CAMPANA 1 - 2026) ---
+    {
+        id: 47188,
+        name: "Iluminador Líquido Illuskin THE ONE",
+        brand: "The ONE",
+        price: 8.46,
+        regularPrice: 20.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F47188%2F47188_1.png",
+        description: "Iluminador líquido versátil para un brillo natural o intenso. Mezclable y modulable.",
+        stock: 50,
+        category: "makeup",
+        tag: "NOVEDAD",
+        rating: 4.7,
+        reviewCount: 54
+    },
+    {
+        id: 46134,
+        name: "BB Cream Beautifier MAX SPF 15 THE ONE",
+        brand: "The ONE",
+        price: 5.77,
+        regularPrice: 17.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F46134%2F46134_1.png",
+        description: "BB Cream multifuncional que hidrata, corrige y protege. Acabado natural.",
+        stock: 289,
+        category: "makeup",
+        tag: "NOVEDAD",
+        rating: 4.8,
+        reviewCount: 142
+    },
+    {
+        id: 46940,
+        name: "Stick Iluminador con Color THE ONE",
+        brand: "The ONE",
+        price: 7.69,
+        regularPrice: 22.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F46940%2F46940_1.png",
+        description: "Iluminador en barra fácil de aplicar para un brillo radiante al instante.",
+        stock: 80,
+        category: "makeup",
+        tag: "OFERTA",
+        rating: 4.8,
+        reviewCount: 552
+    },
+    {
+        id: 46906,
+        name: "Maquillaje Everlasting Sync SPF 20 THE ONE",
+        brand: "The ONE",
+        price: 8.46,
+        regularPrice: 20.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F46906%2F46906_1.png",
+        description: "Base de maquillaje inteligente que se adapta a tu piel y al entorno.",
+        stock: 75,
+        category: "makeup",
+        tag: "NOVEDAD",
+        rating: 4.8,
+        reviewCount: 1038
+    },
+    {
+        id: 43237,
+        name: "Barra de Labios Colour Stylist Ultimate THE ONE",
+        brand: "The ONE",
+        price: 9.99,
+        regularPrice: 16.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F43237%2F43237_1.png",
+        description: "Color intenso y cobertura total en una sola pasada. Acabado cremoso.",
+        stock: 120,
+        category: "makeup",
+        tag: "OFERTA",
+        rating: 4.7,
+        reviewCount: 320
+    },
+
+    // --- CUIDADO FACIAL & MASCARILLAS (CAMPANA 1 - 2026) ---
+    {
+        id: 46319,
+        name: "Niacinamida 10% Power Drops Novage+",
+        brand: "Novage+",
+        price: 26.94,
+        regularPrice: 57.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F46319%2F46319_1.png",
+        description: "Potenciador con Niacinamida para fortalecer la barrera cutánea y mejorar la textura.",
+        stock: 160,
+        category: "skincare",
+        tag: "NOVEDAD",
+        rating: 4.9,
+        reviewCount: 160
+    },
+    {
+        id: 46992,
+        name: "Mascarilla Gel to Ice Mango Orgánico",
+        brand: "Love Nature",
+        price: 2.30,
+        regularPrice: 6.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F46992%2F46992_1.png",
+        description: "Mascarilla refrescante de mango para una piel radiante.",
+        stock: 468,
+        category: "skincare",
+        tag: "OFERTA",
+        rating: 4.9,
+        reviewCount: 468
+    },
+    {
+        id: 46990,
+        name: "Mascarilla Gel to Ice Sandía Orgánica",
+        brand: "Love Nature",
+        price: 2.30,
+        regularPrice: 6.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F46990%2F46990_1.png",
+        description: "Mascarilla hidratante de sandía. Úsala fría para un efecto calmante.",
+        stock: 567,
+        category: "skincare",
+        tag: "OFERTA",
+        rating: 4.8,
+        reviewCount: 567
+    },
+    {
+        id: 48675,
+        name: "Caja de Regalo Crema Universal - Edición Especial",
+        brand: "Crema Universal",
+        price: 13.85,
+        regularPrice: 36.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F48675%2F48675_1.png",
+        description: "Trío de cremas universales: Grosella Negra, Original y Ciruela Dulce.",
+        stock: 100,
+        category: "skincare",
+        tag: "SET",
+        rating: 5.0,
+        reviewCount: 2
+    },
+    {
+        id: 41070,
+        name: "Contorno de Ojos Renewing Restore Novage+",
+        brand: "Novage+",
+        price: 13.08,
+        regularPrice: 38.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F41070%2F41070_1.png",
+        description: "Contorno de ojos avanzado para restaurar la firmeza.",
+        stock: 504,
+        category: "skincare",
+        tag: "OFERTA",
+        rating: 4.8,
+        reviewCount: 504
+    },
+    {
+        id: 47536,
+        name: "Crema Majestic Magnolia",
+        brand: "Milk & Honey",
+        price: 11.99,
+        regularPrice: 18.00,
+        imageUrl: "https://media-cdn.oriflame.com/productImage?externalMediaId=product-management-media%2FProducts%2F47536%2F47536_1.png",
+        description: "Edición limitada con aroma a magnolia y nutrición intensiva.",
+        stock: 635,
+        category: "personal-care",
+        tag: "NOVEDAD",
+        rating: 4.9,
+        reviewCount: 112
+    }
+];
